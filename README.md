@@ -13,7 +13,7 @@ yarn add liczbySlowniepopolsku
 ## Użycie
 
 ```typescript
-import { LiczbySlownie } from 'liczbySlowniepopolsku';
+import { LiczbySlownie } from 'liczbyslowniepopolsku';
 
 // Podstawowe użycie
 const konwerter = new LiczbySlownie();
